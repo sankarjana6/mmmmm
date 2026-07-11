@@ -1,0 +1,10 @@
+{
+  "name": "Enterprise Movie Booking System",
+  "description": "A complete production-ready Enterprise Movie Booking System, featuring Role-Based Access Control, an advanced Seat Layout Designer, Versioning \u0026 Approval Workflows, Seat Maintenance, and real-time simulator hubs.",
+  "requestFramePermissions": [
+    "camera"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
